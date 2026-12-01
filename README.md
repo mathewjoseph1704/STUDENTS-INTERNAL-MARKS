@@ -5,6 +5,7 @@ This project contains an Excel-based student internal marks management sheet des
 It organizes student marks across different academic activities and automatically calculates the total internal marks using Excel formulas.
 
 📊 Dataset Description
+
 The Excel workbook contains the following columns:
 
 Column	                                    Description
@@ -23,7 +24,7 @@ TOTAL INTERNAL MARKS	                     Automatically calculated total
 - Automatic calculation of total internal marks.
 - Organized tabular data using Microsoft Excel.
 
--  
+  
 🧮 Excel Formula
 The total internal marks are calculated using the SUM function:
 =SUM(C2+D2+E2)
