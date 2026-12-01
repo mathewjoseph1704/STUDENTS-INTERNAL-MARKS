@@ -15,5 +15,6 @@ It organizes student marks across different academic activities and automaticall
 
   
 🧮 Excel Formula
+
 The total internal marks are calculated using the SUM function:
 =SUM(C2+D2+E2)
