@@ -1,5 +1,6 @@
 Students Internal Marks Management
 
+
 📌 Project Overview
 
 
@@ -12,7 +13,6 @@ It organizes student marks across different academic activities and automaticall
 - Seminar marks recording.
 - Assignment marks recording.
 - Main project marks recording.
-- Automatic calculation of total internal marks.
 - Organized tabular data using Microsoft Excel.
 
   
